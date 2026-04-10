@@ -1,0 +1,22 @@
+[
+  {
+    "id": 1,
+    "output": "Here are three recommended laptops based on your preferences."
+  },
+  {
+    "id": 2,
+    "output": ""
+  },
+  {
+    "id": 3,
+    "output": "Okay"
+  },
+  {
+    "id": 4,
+    "output": "I don't know which product is best for you."
+  },
+  {
+    "id": 5,
+    "output": "Based on your budget and usage, this phone is the best match."
+  }
+]
